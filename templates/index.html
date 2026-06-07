@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Quick Notes</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>📝 Quick Note App</h1>
+    <p class="subtitle">Write, save and manage your notes instantly</p>
+
+    <div class="card">
+        <textarea id="noteInput" placeholder="Write your note here..."></textarea>
+        <button onclick="saveNote()">➕ Save Note</button>
+    </div>
+
+    <h2>📌 Your Notes</h2>
+
+    <ul id="notesList"></ul>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
